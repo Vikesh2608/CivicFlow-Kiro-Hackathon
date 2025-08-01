@@ -1,0 +1,21 @@
+project: CivicFlow
+description: >
+  CivicFlow is an AI-powered assistant that helps Americans access local civic information such as voting deadlines,
+  elected representatives, government meeting summaries, and local service reporting. The assistant responds based
+  on ZIP code input and automates workflows like generating emails to reps or reporting community issues.
+
+features:
+  - name: Search civic info by ZIP
+    description: When a user enters their ZIP code, fetch data from public civic APIs to show upcoming elections, local reps, and community services.
+
+  - name: Generate email to elected reps
+    description: Use AI to generate a professional email addressed to the user's local representative, pre-filled with civic concerns.
+
+  - name: Summarize city council meetings
+    description: Fetch transcripts or minutes from public portals and summarize them using LLMs or text summarization tools.
+
+  - name: Report a local issue
+    description: Allow user to auto-fill a basic form to report a public issue (e.g., pothole, trash, outage) and simulate submission.
+
+  - name: Responsive frontend UI
+    description: Create a responsive React UI with Tailwind CSS and components for input, result display, and report submission.
